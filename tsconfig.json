@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "es5",                              // Target ES5 for broad browser compatibility
+    "module": "esnext",                           // Modern module system for React
+    "lib": ["dom", "es6"],                        // Include DOM and ES6 libraries
+    "allowJs": true,                              // Allow JavaScript files
+    "skipLibCheck": true,                         // Skip type checking of declaration files
+    "esModuleInterop": true,                      // Enable ES module interoperability
+    "allowSyntheticDefaultImports": true,         // Allow default imports from modules
+    "strict": false,                              // Relaxed mode for easier development
+    "moduleResolution": "node",                   // Node.js module resolution
+    "resolveJsonModule": true,                    // Allow importing JSON modules
+    "isolatedModules": true,                      // Ensure each file can be safely transpiled
+    "noEmit": true,                               // Don't emit compiled files (handled by CRA)
+    "jsx": "react-jsx"                            // Modern JSX transform for React 17+
+  },
+  "include": ["src"]                              // Include all TypeScript files in src directory
+}
